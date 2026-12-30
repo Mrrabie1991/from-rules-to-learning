@@ -1,0 +1,2802 @@
+[
+ {
+  "episode": 1,
+  "steps": 62,
+  "reward": 49.62015171286184,
+  "epsilon": 1.0,
+  "evaluation": null
+ },
+ {
+  "episode": 2,
+  "steps": 27,
+  "reward": 15.758767063659615,
+  "epsilon": 0.98,
+  "evaluation": null
+ },
+ {
+  "episode": 3,
+  "steps": 24,
+  "reward": 12.652581643825396,
+  "epsilon": 0.9603999999999999,
+  "evaluation": null
+ },
+ {
+  "episode": 4,
+  "steps": 13,
+  "reward": 1.9434852366335722,
+  "epsilon": 0.9411919999999999,
+  "evaluation": null
+ },
+ {
+  "episode": 5,
+  "steps": 38,
+  "reward": 26.833301468356524,
+  "epsilon": 0.9223681599999999,
+  "evaluation": null
+ },
+ {
+  "episode": 6,
+  "steps": 22,
+  "reward": 10.836513750068843,
+  "epsilon": 0.9039207967999998,
+  "evaluation": null
+ },
+ {
+  "episode": 7,
+  "steps": 31,
+  "reward": 19.882812916650433,
+  "epsilon": 0.8858423808639998,
+  "evaluation": null
+ },
+ {
+  "episode": 8,
+  "steps": 18,
+  "reward": 6.71499477736652,
+  "epsilon": 0.8681255332467198,
+  "evaluation": null
+ },
+ {
+  "episode": 9,
+  "steps": 26,
+  "reward": 14.9495068978169,
+  "epsilon": 0.8507630225817854,
+  "evaluation": null
+ },
+ {
+  "episode": 10,
+  "steps": 21,
+  "reward": 9.907303160987794,
+  "epsilon": 0.8337477621301497,
+  "evaluation": 10.6
+ },
+ {
+  "episode": 11,
+  "steps": 33,
+  "reward": 21.786198521452025,
+  "epsilon": 0.8170728068875467,
+  "evaluation": null
+ },
+ {
+  "episode": 12,
+  "steps": 26,
+  "reward": 14.818060627952217,
+  "epsilon": 0.8007313507497957,
+  "evaluation": null
+ },
+ {
+  "episode": 13,
+  "steps": 21,
+  "reward": 9.613642096426336,
+  "epsilon": 0.7847167237347998,
+  "evaluation": null
+ },
+ {
+  "episode": 14,
+  "steps": 55,
+  "reward": 42.872797004692245,
+  "epsilon": 0.7690223892601038,
+  "evaluation": null
+ },
+ {
+  "episode": 15,
+  "steps": 27,
+  "reward": 15.717741661891342,
+  "epsilon": 0.7536419414749017,
+  "evaluation": null
+ },
+ {
+  "episode": 16,
+  "steps": 22,
+  "reward": 10.919397048698741,
+  "epsilon": 0.7385691026454037,
+  "evaluation": null
+ },
+ {
+  "episode": 17,
+  "steps": 16,
+  "reward": 4.868289172276853,
+  "epsilon": 0.7237977205924956,
+  "evaluation": null
+ },
+ {
+  "episode": 18,
+  "steps": 14,
+  "reward": 2.8928393036127087,
+  "epsilon": 0.7093217661806457,
+  "evaluation": null
+ },
+ {
+  "episode": 19,
+  "steps": 32,
+  "reward": 20.655146045342548,
+  "epsilon": 0.6951353308570327,
+  "evaluation": null
+ },
+ {
+  "episode": 20,
+  "steps": 21,
+  "reward": 9.748649266920982,
+  "epsilon": 0.6812326242398921,
+  "evaluation": 16.8
+ },
+ {
+  "episode": 21,
+  "steps": 24,
+  "reward": 12.900661986495834,
+  "epsilon": 0.6676079717550942,
+  "evaluation": null
+ },
+ {
+  "episode": 22,
+  "steps": 29,
+  "reward": 17.551231831312183,
+  "epsilon": 0.6542558123199923,
+  "evaluation": null
+ },
+ {
+  "episode": 23,
+  "steps": 27,
+  "reward": 15.866877636732536,
+  "epsilon": 0.6411706960735924,
+  "evaluation": null
+ },
+ {
+  "episode": 24,
+  "steps": 26,
+  "reward": 14.952221708220893,
+  "epsilon": 0.6283472821521205,
+  "evaluation": null
+ },
+ {
+  "episode": 25,
+  "steps": 30,
+  "reward": 18.81156447702088,
+  "epsilon": 0.6157803365090782,
+  "evaluation": null
+ },
+ {
+  "episode": 26,
+  "steps": 20,
+  "reward": 8.79785861670971,
+  "epsilon": 0.6034647297788965,
+  "evaluation": null
+ },
+ {
+  "episode": 27,
+  "steps": 15,
+  "reward": 3.869535120204091,
+  "epsilon": 0.5913954351833186,
+  "evaluation": null
+ },
+ {
+  "episode": 28,
+  "steps": 25,
+  "reward": 13.604970118030906,
+  "epsilon": 0.5795675264796523,
+  "evaluation": null
+ },
+ {
+  "episode": 29,
+  "steps": 16,
+  "reward": 4.914795112994035,
+  "epsilon": 0.5679761759500592,
+  "evaluation": null
+ },
+ {
+  "episode": 30,
+  "steps": 33,
+  "reward": 21.882545800157825,
+  "epsilon": 0.5566166524310581,
+  "evaluation": 24.6
+ },
+ {
+  "episode": 31,
+  "steps": 24,
+  "reward": 12.813447273639028,
+  "epsilon": 0.5454843193824369,
+  "evaluation": null
+ },
+ {
+  "episode": 32,
+  "steps": 76,
+  "reward": 62.377530662016966,
+  "epsilon": 0.5345746329947881,
+  "evaluation": null
+ },
+ {
+  "episode": 33,
+  "steps": 44,
+  "reward": 32.53577483790577,
+  "epsilon": 0.5238831403348924,
+  "evaluation": null
+ },
+ {
+  "episode": 34,
+  "steps": 35,
+  "reward": 23.25777019970119,
+  "epsilon": 0.5134054775281945,
+  "evaluation": null
+ },
+ {
+  "episode": 35,
+  "steps": 68,
+  "reward": 55.88484320587014,
+  "epsilon": 0.5031373679776306,
+  "evaluation": null
+ },
+ {
+  "episode": 36,
+  "steps": 39,
+  "reward": 27.55034836977719,
+  "epsilon": 0.493074620618078,
+  "evaluation": null
+ },
+ {
+  "episode": 37,
+  "steps": 75,
+  "reward": 62.723348419053934,
+  "epsilon": 0.48321312820571644,
+  "evaluation": null
+ },
+ {
+  "episode": 38,
+  "steps": 41,
+  "reward": 29.39412436136044,
+  "epsilon": 0.4735488656416021,
+  "evaluation": null
+ },
+ {
+  "episode": 39,
+  "steps": 41,
+  "reward": 29.362460378347883,
+  "epsilon": 0.46407788832877006,
+  "evaluation": null
+ },
+ {
+  "episode": 40,
+  "steps": 15,
+  "reward": 3.814166834205391,
+  "epsilon": 0.45479633056219465,
+  "evaluation": 104.3
+ },
+ {
+  "episode": 41,
+  "steps": 67,
+  "reward": 55.10279689041201,
+  "epsilon": 0.44570040395095073,
+  "evaluation": null
+ },
+ {
+  "episode": 42,
+  "steps": 26,
+  "reward": 14.809165331674741,
+  "epsilon": 0.4367863958719317,
+  "evaluation": null
+ },
+ {
+  "episode": 43,
+  "steps": 170,
+  "reward": 148.31743415552194,
+  "epsilon": 0.42805066795449304,
+  "evaluation": null
+ },
+ {
+  "episode": 44,
+  "steps": 47,
+  "reward": 34.4850476580672,
+  "epsilon": 0.41948965459540316,
+  "evaluation": null
+ },
+ {
+  "episode": 45,
+  "steps": 19,
+  "reward": 7.896979549038228,
+  "epsilon": 0.4110998615034951,
+  "evaluation": null
+ },
+ {
+  "episode": 46,
+  "steps": 117,
+  "reward": 103.54408113617677,
+  "epsilon": 0.4028778642734252,
+  "evaluation": null
+ },
+ {
+  "episode": 47,
+  "steps": 84,
+  "reward": 67.29987123864704,
+  "epsilon": 0.39482030698795667,
+  "evaluation": null
+ },
+ {
+  "episode": 48,
+  "steps": 185,
+  "reward": 171.39004455187248,
+  "epsilon": 0.38692390084819756,
+  "evaluation": null
+ },
+ {
+  "episode": 49,
+  "steps": 141,
+  "reward": 123.42224867302278,
+  "epsilon": 0.3791854228312336,
+  "evaluation": null
+ },
+ {
+  "episode": 50,
+  "steps": 86,
+  "reward": 69.51065582321024,
+  "epsilon": 0.37160171437460887,
+  "evaluation": 118.0
+ },
+ {
+  "episode": 51,
+  "steps": 50,
+  "reward": 37.65514830178581,
+  "epsilon": 0.3641696800871167,
+  "evaluation": null
+ },
+ {
+  "episode": 52,
+  "steps": 105,
+  "reward": 86.72212588558908,
+  "epsilon": 0.35688628648537435,
+  "evaluation": null
+ },
+ {
+  "episode": 53,
+  "steps": 99,
+  "reward": 82.70459574654228,
+  "epsilon": 0.34974856075566685,
+  "evaluation": null
+ },
+ {
+  "episode": 54,
+  "steps": 124,
+  "reward": 105.85368203930555,
+  "epsilon": 0.3427535895405535,
+  "evaluation": null
+ },
+ {
+  "episode": 55,
+  "steps": 67,
+  "reward": 54.201662306569034,
+  "epsilon": 0.33589851774974244,
+  "evaluation": null
+ },
+ {
+  "episode": 56,
+  "steps": 42,
+  "reward": 30.497515116631973,
+  "epsilon": 0.3291805473947476,
+  "evaluation": null
+ },
+ {
+  "episode": 57,
+  "steps": 59,
+  "reward": 42.229617762193065,
+  "epsilon": 0.32259693644685267,
+  "evaluation": null
+ },
+ {
+  "episode": 58,
+  "steps": 178,
+  "reward": 157.27253656876263,
+  "epsilon": 0.3161449977179156,
+  "evaluation": null
+ },
+ {
+  "episode": 59,
+  "steps": 159,
+  "reward": 136.60295427752428,
+  "epsilon": 0.3098220977635573,
+  "evaluation": null
+ },
+ {
+  "episode": 60,
+  "steps": 151,
+  "reward": 129.44693527573253,
+  "epsilon": 0.30362565580828615,
+  "evaluation": 177.7
+ },
+ {
+  "episode": 61,
+  "steps": 49,
+  "reward": 37.62073965168675,
+  "epsilon": 0.2975531426921204,
+  "evaluation": null
+ },
+ {
+  "episode": 62,
+  "steps": 111,
+  "reward": 92.370253937674,
+  "epsilon": 0.291602079838278,
+  "evaluation": null
+ },
+ {
+  "episode": 63,
+  "steps": 123,
+  "reward": 104.76003206719452,
+  "epsilon": 0.2857700382415124,
+  "evaluation": null
+ },
+ {
+  "episode": 64,
+  "steps": 85,
+  "reward": 67.49536631621888,
+  "epsilon": 0.2800546374766822,
+  "evaluation": null
+ },
+ {
+  "episode": 65,
+  "steps": 339,
+  "reward": 313.0798019315117,
+  "epsilon": 0.27445354472714856,
+  "evaluation": null
+ },
+ {
+  "episode": 66,
+  "steps": 177,
+  "reward": 158.09317292865734,
+  "epsilon": 0.2689644738326056,
+  "evaluation": null
+ },
+ {
+  "episode": 67,
+  "steps": 99,
+  "reward": 79.66860479987227,
+  "epsilon": 0.26358518435595346,
+  "evaluation": null
+ },
+ {
+  "episode": 68,
+  "steps": 148,
+  "reward": 124.90713837494698,
+  "epsilon": 0.25831348066883436,
+  "evaluation": null
+ },
+ {
+  "episode": 69,
+  "steps": 108,
+  "reward": 86.9942696878221,
+  "epsilon": 0.2531472110554577,
+  "evaluation": null
+ },
+ {
+  "episode": 70,
+  "steps": 118,
+  "reward": 101.10529591135132,
+  "epsilon": 0.24808426683434853,
+  "evaluation": 162.5
+ },
+ {
+  "episode": 71,
+  "steps": 68,
+  "reward": 51.429395530535835,
+  "epsilon": 0.24312258149766156,
+  "evaluation": null
+ },
+ {
+  "episode": 72,
+  "steps": 119,
+  "reward": 97.44645795980468,
+  "epsilon": 0.2382601298677083,
+  "evaluation": null
+ },
+ {
+  "episode": 73,
+  "steps": 123,
+  "reward": 104.26428575166504,
+  "epsilon": 0.23349492727035415,
+  "evaluation": null
+ },
+ {
+  "episode": 74,
+  "steps": 90,
+  "reward": 70.81230351708362,
+  "epsilon": 0.22882502872494706,
+  "evaluation": null
+ },
+ {
+  "episode": 75,
+  "steps": 105,
+  "reward": 84.57936050407588,
+  "epsilon": 0.22424852815044813,
+  "evaluation": null
+ },
+ {
+  "episode": 76,
+  "steps": 87,
+  "reward": 67.96258812964662,
+  "epsilon": 0.21976355758743915,
+  "evaluation": null
+ },
+ {
+  "episode": 77,
+  "steps": 196,
+  "reward": 177.1187133644726,
+  "epsilon": 0.21536828643569036,
+  "evaluation": null
+ },
+ {
+  "episode": 78,
+  "steps": 222,
+  "reward": 199.35022124985116,
+  "epsilon": 0.21106092070697655,
+  "evaluation": null
+ },
+ {
+  "episode": 79,
+  "steps": 172,
+  "reward": 149.62865456406726,
+  "epsilon": 0.20683970229283702,
+  "evaluation": null
+ },
+ {
+  "episode": 80,
+  "steps": 94,
+  "reward": 76.77025466597692,
+  "epsilon": 0.20270290824698028,
+  "evaluation": 138.5
+ },
+ {
+  "episode": 81,
+  "steps": 54,
+  "reward": 38.31195377572441,
+  "epsilon": 0.19864885008204067,
+  "evaluation": null
+ },
+ {
+  "episode": 82,
+  "steps": 90,
+  "reward": 72.89709981107153,
+  "epsilon": 0.19467587308039985,
+  "evaluation": null
+ },
+ {
+  "episode": 83,
+  "steps": 85,
+  "reward": 67.47987292334436,
+  "epsilon": 0.19078235561879187,
+  "evaluation": null
+ },
+ {
+  "episode": 84,
+  "steps": 108,
+  "reward": 90.44746116520835,
+  "epsilon": 0.18696670850641603,
+  "evaluation": null
+ },
+ {
+  "episode": 85,
+  "steps": 130,
+  "reward": 105.73302849549796,
+  "epsilon": 0.18322737433628772,
+  "evaluation": null
+ },
+ {
+  "episode": 86,
+  "steps": 131,
+  "reward": 113.05490523707122,
+  "epsilon": 0.17956282684956196,
+  "evaluation": null
+ },
+ {
+  "episode": 87,
+  "steps": 156,
+  "reward": 131.87438700818464,
+  "epsilon": 0.1759715703125707,
+  "evaluation": null
+ },
+ {
+  "episode": 88,
+  "steps": 287,
+  "reward": 257.1052129156076,
+  "epsilon": 0.1724521389063193,
+  "evaluation": null
+ },
+ {
+  "episode": 89,
+  "steps": 251,
+  "reward": 229.50101595204333,
+  "epsilon": 0.16900309612819292,
+  "evaluation": null
+ },
+ {
+  "episode": 90,
+  "steps": 96,
+  "reward": 76.62556533180249,
+  "epsilon": 0.16562303420562907,
+  "evaluation": 154.5
+ },
+ {
+  "episode": 91,
+  "steps": 20,
+  "reward": 8.75641848780215,
+  "epsilon": 0.16231057352151648,
+  "evaluation": null
+ },
+ {
+  "episode": 92,
+  "steps": 13,
+  "reward": 1.8685506287962195,
+  "epsilon": 0.15906436205108615,
+  "evaluation": null
+ },
+ {
+  "episode": 93,
+  "steps": 114,
+  "reward": 94.4838051387691,
+  "epsilon": 0.15588307481006441,
+  "evaluation": null
+ },
+ {
+  "episode": 94,
+  "steps": 97,
+  "reward": 79.71825401582751,
+  "epsilon": 0.15276541331386312,
+  "evaluation": null
+ },
+ {
+  "episode": 95,
+  "steps": 94,
+  "reward": 77.71721327328522,
+  "epsilon": 0.14971010504758586,
+  "evaluation": null
+ },
+ {
+  "episode": 96,
+  "steps": 251,
+  "reward": 220.76156725363902,
+  "epsilon": 0.14671590294663414,
+  "evaluation": null
+ },
+ {
+  "episode": 97,
+  "steps": 113,
+  "reward": 96.01808052700946,
+  "epsilon": 0.14378158488770146,
+  "evaluation": null
+ },
+ {
+  "episode": 98,
+  "steps": 178,
+  "reward": 149.4149638078641,
+  "epsilon": 0.14090595318994742,
+  "evaluation": null
+ },
+ {
+  "episode": 99,
+  "steps": 13,
+  "reward": 1.9317690936382874,
+  "epsilon": 0.13808783412614847,
+  "evaluation": null
+ },
+ {
+  "episode": 100,
+  "steps": 223,
+  "reward": 200.58372474288328,
+  "epsilon": 0.13532607744362551,
+  "evaluation": 170.3
+ },
+ {
+  "episode": 101,
+  "steps": 149,
+  "reward": 128.60109054055067,
+  "epsilon": 0.132619555894753,
+  "evaluation": null
+ },
+ {
+  "episode": 102,
+  "steps": 145,
+  "reward": 119.74990954727397,
+  "epsilon": 0.12996716477685794,
+  "evaluation": null
+ },
+ {
+  "episode": 103,
+  "steps": 100,
+  "reward": 82.46700136872383,
+  "epsilon": 0.12736782148132078,
+  "evaluation": null
+ },
+ {
+  "episode": 104,
+  "steps": 129,
+  "reward": 104.36871837484651,
+  "epsilon": 0.12482046505169436,
+  "evaluation": null
+ },
+ {
+  "episode": 105,
+  "steps": 87,
+  "reward": 71.10333151528611,
+  "epsilon": 0.12232405575066048,
+  "evaluation": null
+ },
+ {
+  "episode": 106,
+  "steps": 181,
+  "reward": 155.65099939608479,
+  "epsilon": 0.11987757463564727,
+  "evaluation": null
+ },
+ {
+  "episode": 107,
+  "steps": 100,
+  "reward": 84.27562460936608,
+  "epsilon": 0.11748002314293432,
+  "evaluation": null
+ },
+ {
+  "episode": 108,
+  "steps": 107,
+  "reward": 84.47865753938679,
+  "epsilon": 0.11513042268007563,
+  "evaluation": null
+ },
+ {
+  "episode": 109,
+  "steps": 65,
+  "reward": 53.319064685182234,
+  "epsilon": 0.11282781422647412,
+  "evaluation": null
+ },
+ {
+  "episode": 110,
+  "steps": 88,
+  "reward": 71.97703920430504,
+  "epsilon": 0.11057125794194463,
+  "evaluation": 135.4
+ },
+ {
+  "episode": 111,
+  "steps": 132,
+  "reward": 109.42972291128244,
+  "epsilon": 0.10835983278310574,
+  "evaluation": null
+ },
+ {
+  "episode": 112,
+  "steps": 205,
+  "reward": 180.78525794242753,
+  "epsilon": 0.10619263612744362,
+  "evaluation": null
+ },
+ {
+  "episode": 113,
+  "steps": 110,
+  "reward": 89.54070599144323,
+  "epsilon": 0.10406878340489474,
+  "evaluation": null
+ },
+ {
+  "episode": 114,
+  "steps": 104,
+  "reward": 83.07164358170698,
+  "epsilon": 0.10198740773679685,
+  "evaluation": null
+ },
+ {
+  "episode": 115,
+  "steps": 133,
+  "reward": 111.08529954683036,
+  "epsilon": 0.09994765958206091,
+  "evaluation": null
+ },
+ {
+  "episode": 116,
+  "steps": 183,
+  "reward": 153.7374930828811,
+  "epsilon": 0.0979487063904197,
+  "evaluation": null
+ },
+ {
+  "episode": 117,
+  "steps": 118,
+  "reward": 101.31330740901176,
+  "epsilon": 0.0959897322626113,
+  "evaluation": null
+ },
+ {
+  "episode": 118,
+  "steps": 309,
+  "reward": 275.86264602018065,
+  "epsilon": 0.09406993761735907,
+  "evaluation": null
+ },
+ {
+  "episode": 119,
+  "steps": 152,
+  "reward": 126.32466697294157,
+  "epsilon": 0.0921885388650119,
+  "evaluation": null
+ },
+ {
+  "episode": 120,
+  "steps": 177,
+  "reward": 148.7673684138689,
+  "epsilon": 0.09034476808771166,
+  "evaluation": 202.5
+ },
+ {
+  "episode": 121,
+  "steps": 196,
+  "reward": 172.06031045105775,
+  "epsilon": 0.08853787272595742,
+  "evaluation": null
+ },
+ {
+  "episode": 122,
+  "steps": 88,
+  "reward": 67.83263319581746,
+  "epsilon": 0.08676711527143827,
+  "evaluation": null
+ },
+ {
+  "episode": 123,
+  "steps": 144,
+  "reward": 119.02463088552463,
+  "epsilon": 0.0850317729660095,
+  "evaluation": null
+ },
+ {
+  "episode": 124,
+  "steps": 279,
+  "reward": 253.84203782231793,
+  "epsilon": 0.08333113750668932,
+  "evaluation": null
+ },
+ {
+  "episode": 125,
+  "steps": 161,
+  "reward": 139.05400189285288,
+  "epsilon": 0.08166451475655553,
+  "evaluation": null
+ },
+ {
+  "episode": 126,
+  "steps": 314,
+  "reward": 278.93152181666807,
+  "epsilon": 0.08003122446142442,
+  "evaluation": null
+ },
+ {
+  "episode": 127,
+  "steps": 128,
+  "reward": 106.31637804582715,
+  "epsilon": 0.07843059997219594,
+  "evaluation": null
+ },
+ {
+  "episode": 128,
+  "steps": 203,
+  "reward": 182.34923053152164,
+  "epsilon": 0.07686198797275202,
+  "evaluation": null
+ },
+ {
+  "episode": 129,
+  "steps": 173,
+  "reward": 148.29431053835432,
+  "epsilon": 0.07532474821329699,
+  "evaluation": null
+ },
+ {
+  "episode": 130,
+  "steps": 173,
+  "reward": 150.46250725120765,
+  "epsilon": 0.07381825324903105,
+  "evaluation": 144.0
+ },
+ {
+  "episode": 131,
+  "steps": 123,
+  "reward": 103.47472032874354,
+  "epsilon": 0.07234188818405042,
+  "evaluation": null
+ },
+ {
+  "episode": 132,
+  "steps": 134,
+  "reward": 113.01828020953108,
+  "epsilon": 0.07089505042036941,
+  "evaluation": null
+ },
+ {
+  "episode": 133,
+  "steps": 179,
+  "reward": 157.4590523789405,
+  "epsilon": 0.06947714941196202,
+  "evaluation": null
+ },
+ {
+  "episode": 134,
+  "steps": 133,
+  "reward": 110.5594337897608,
+  "epsilon": 0.06808760642372277,
+  "evaluation": null
+ },
+ {
+  "episode": 135,
+  "steps": 121,
+  "reward": 100.76407537527852,
+  "epsilon": 0.06672585429524831,
+  "evaluation": null
+ },
+ {
+  "episode": 136,
+  "steps": 192,
+  "reward": 163.26572524448272,
+  "epsilon": 0.06539133720934334,
+  "evaluation": null
+ },
+ {
+  "episode": 137,
+  "steps": 147,
+  "reward": 123.81298841859675,
+  "epsilon": 0.06408351046515648,
+  "evaluation": null
+ },
+ {
+  "episode": 138,
+  "steps": 109,
+  "reward": 88.46785538652911,
+  "epsilon": 0.06280184025585335,
+  "evaluation": null
+ },
+ {
+  "episode": 139,
+  "steps": 176,
+  "reward": 152.0166108553298,
+  "epsilon": 0.061545803450736285,
+  "evaluation": null
+ },
+ {
+  "episode": 140,
+  "steps": 110,
+  "reward": 89.43001774111765,
+  "epsilon": 0.060314887381721555,
+  "evaluation": 163.2
+ },
+ {
+  "episode": 141,
+  "steps": 143,
+  "reward": 123.40052993884314,
+  "epsilon": 0.05910858963408712,
+  "evaluation": null
+ },
+ {
+  "episode": 142,
+  "steps": 129,
+  "reward": 105.54205518121594,
+  "epsilon": 0.05792641784140538,
+  "evaluation": null
+ },
+ {
+  "episode": 143,
+  "steps": 126,
+  "reward": 102.70735526416098,
+  "epsilon": 0.05676788948457727,
+  "evaluation": null
+ },
+ {
+  "episode": 144,
+  "steps": 155,
+  "reward": 129.77007748093453,
+  "epsilon": 0.055632531694885724,
+  "evaluation": null
+ },
+ {
+  "episode": 145,
+  "steps": 500,
+  "reward": 484.96502962657223,
+  "epsilon": 0.054519881060988006,
+  "evaluation": null
+ },
+ {
+  "episode": 146,
+  "steps": 96,
+  "reward": 75.57106516759082,
+  "epsilon": 0.05342948343976824,
+  "evaluation": null
+ },
+ {
+  "episode": 147,
+  "steps": 207,
+  "reward": 175.80895906166992,
+  "epsilon": 0.052360893770972874,
+  "evaluation": null
+ },
+ {
+  "episode": 148,
+  "steps": 210,
+  "reward": 190.8855056645029,
+  "epsilon": 0.05131367589555342,
+  "evaluation": null
+ },
+ {
+  "episode": 149,
+  "steps": 88,
+  "reward": 66.81925551324385,
+  "epsilon": 0.05028740237764235,
+  "evaluation": null
+ },
+ {
+  "episode": 150,
+  "steps": 110,
+  "reward": 93.37133410233075,
+  "epsilon": 0.0492816543300895,
+  "evaluation": 160.5
+ },
+ {
+  "episode": 151,
+  "steps": 171,
+  "reward": 149.36945157523738,
+  "epsilon": 0.04829602124348771,
+  "evaluation": null
+ },
+ {
+  "episode": 152,
+  "steps": 58,
+  "reward": 41.962907180562595,
+  "epsilon": 0.04733010081861796,
+  "evaluation": null
+ },
+ {
+  "episode": 153,
+  "steps": 205,
+  "reward": 190.69436670623247,
+  "epsilon": 0.0463834988022456,
+  "evaluation": null
+ },
+ {
+  "episode": 154,
+  "steps": 271,
+  "reward": 244.9486011045985,
+  "epsilon": 0.04545582882620069,
+  "evaluation": null
+ },
+ {
+  "episode": 155,
+  "steps": 123,
+  "reward": 102.84247350613006,
+  "epsilon": 0.04454671224967667,
+  "evaluation": null
+ },
+ {
+  "episode": 156,
+  "steps": 269,
+  "reward": 242.65342804925027,
+  "epsilon": 0.043655778004683135,
+  "evaluation": null
+ },
+ {
+  "episode": 157,
+  "steps": 195,
+  "reward": 171.1480349327306,
+  "epsilon": 0.04278266244458947,
+  "evaluation": null
+ },
+ {
+  "episode": 158,
+  "steps": 192,
+  "reward": 160.79392322199416,
+  "epsilon": 0.04192700919569768,
+  "evaluation": null
+ },
+ {
+  "episode": 159,
+  "steps": 180,
+  "reward": 159.81085692027116,
+  "epsilon": 0.04108846901178373,
+  "evaluation": null
+ },
+ {
+  "episode": 160,
+  "steps": 113,
+  "reward": 98.26707007931546,
+  "epsilon": 0.04026669963154805,
+  "evaluation": 134.0
+ },
+ {
+  "episode": 161,
+  "steps": 88,
+  "reward": 68.86406080573796,
+  "epsilon": 0.03946136563891709,
+  "evaluation": null
+ },
+ {
+  "episode": 162,
+  "steps": 358,
+  "reward": 327.6023507567587,
+  "epsilon": 0.03867213832613875,
+  "evaluation": null
+ },
+ {
+  "episode": 163,
+  "steps": 46,
+  "reward": 34.45336834813933,
+  "epsilon": 0.037898695559615975,
+  "evaluation": null
+ },
+ {
+  "episode": 164,
+  "steps": 242,
+  "reward": 217.75493215310857,
+  "epsilon": 0.03714072164842366,
+  "evaluation": null
+ },
+ {
+  "episode": 165,
+  "steps": 105,
+  "reward": 88.58919562590309,
+  "epsilon": 0.03639790721545518,
+  "evaluation": null
+ },
+ {
+  "episode": 166,
+  "steps": 117,
+  "reward": 96.58792980220174,
+  "epsilon": 0.035669949071146075,
+  "evaluation": null
+ },
+ {
+  "episode": 167,
+  "steps": 209,
+  "reward": 188.75274685244088,
+  "epsilon": 0.034956550089723155,
+  "evaluation": null
+ },
+ {
+  "episode": 168,
+  "steps": 106,
+  "reward": 86.35002877051011,
+  "epsilon": 0.03425741908792869,
+  "evaluation": null
+ },
+ {
+  "episode": 169,
+  "steps": 89,
+  "reward": 69.48480366896841,
+  "epsilon": 0.03357227070617012,
+  "evaluation": null
+ },
+ {
+  "episode": 170,
+  "steps": 119,
+  "reward": 99.80799416918887,
+  "epsilon": 0.032900825292046715,
+  "evaluation": 182.8
+ },
+ {
+  "episode": 171,
+  "steps": 85,
+  "reward": 68.31572229797021,
+  "epsilon": 0.03224280878620578,
+  "evaluation": null
+ },
+ {
+  "episode": 172,
+  "steps": 108,
+  "reward": 84.78108065412383,
+  "epsilon": 0.031597952610481664,
+  "evaluation": null
+ },
+ {
+  "episode": 173,
+  "steps": 176,
+  "reward": 158.3583136253525,
+  "epsilon": 0.03096599355827203,
+  "evaluation": null
+ },
+ {
+  "episode": 174,
+  "steps": 207,
+  "reward": 183.5910025930033,
+  "epsilon": 0.030346673687106588,
+  "evaluation": null
+ },
+ {
+  "episode": 175,
+  "steps": 109,
+  "reward": 87.82914486334192,
+  "epsilon": 0.029739740213364455,
+  "evaluation": null
+ },
+ {
+  "episode": 176,
+  "steps": 123,
+  "reward": 100.5079539841041,
+  "epsilon": 0.029144945409097164,
+  "evaluation": null
+ },
+ {
+  "episode": 177,
+  "steps": 167,
+  "reward": 144.2250847135205,
+  "epsilon": 0.02856204650091522,
+  "evaluation": null
+ },
+ {
+  "episode": 178,
+  "steps": 79,
+  "reward": 60.231029130332175,
+  "epsilon": 0.027990805570896914,
+  "evaluation": null
+ },
+ {
+  "episode": 179,
+  "steps": 207,
+  "reward": 178.4495765058441,
+  "epsilon": 0.027430989459478975,
+  "evaluation": null
+ },
+ {
+  "episode": 180,
+  "steps": 153,
+  "reward": 131.38518535607696,
+  "epsilon": 0.026882369670289397,
+  "evaluation": 114.2
+ },
+ {
+  "episode": 181,
+  "steps": 184,
+  "reward": 164.4558447008954,
+  "epsilon": 0.026344722276883607,
+  "evaluation": null
+ },
+ {
+  "episode": 182,
+  "steps": 259,
+  "reward": 231.35284231393578,
+  "epsilon": 0.025817827831345935,
+  "evaluation": null
+ },
+ {
+  "episode": 183,
+  "steps": 228,
+  "reward": 211.98722949632182,
+  "epsilon": 0.025301471274719014,
+  "evaluation": null
+ },
+ {
+  "episode": 184,
+  "steps": 120,
+  "reward": 95.90884419679644,
+  "epsilon": 0.024795441849224633,
+  "evaluation": null
+ },
+ {
+  "episode": 185,
+  "steps": 123,
+  "reward": 99.43740860723337,
+  "epsilon": 0.02429953301224014,
+  "evaluation": null
+ },
+ {
+  "episode": 186,
+  "steps": 195,
+  "reward": 166.53853082791898,
+  "epsilon": 0.02381354235199534,
+  "evaluation": null
+ },
+ {
+  "episode": 187,
+  "steps": 131,
+  "reward": 109.74052045200948,
+  "epsilon": 0.02333727150495543,
+  "evaluation": null
+ },
+ {
+  "episode": 188,
+  "steps": 84,
+  "reward": 65.37642786623911,
+  "epsilon": 0.02287052607485632,
+  "evaluation": null
+ },
+ {
+  "episode": 189,
+  "steps": 209,
+  "reward": 185.3683845875553,
+  "epsilon": 0.022413115553359196,
+  "evaluation": null
+ },
+ {
+  "episode": 190,
+  "steps": 268,
+  "reward": 244.64452676735493,
+  "epsilon": 0.021964853242292012,
+  "evaluation": 198.5
+ },
+ {
+  "episode": 191,
+  "steps": 161,
+  "reward": 133.86849236125124,
+  "epsilon": 0.02152555617744617,
+  "evaluation": null
+ },
+ {
+  "episode": 192,
+  "steps": 344,
+  "reward": 315.79452042871304,
+  "epsilon": 0.021095045053897248,
+  "evaluation": null
+ },
+ {
+  "episode": 193,
+  "steps": 64,
+  "reward": 46.12849510032682,
+  "epsilon": 0.020673144152819303,
+  "evaluation": null
+ },
+ {
+  "episode": 194,
+  "steps": 348,
+  "reward": 321.16831991802906,
+  "epsilon": 0.02025968126976292,
+  "evaluation": null
+ },
+ {
+  "episode": 195,
+  "steps": 205,
+  "reward": 182.4656769907566,
+  "epsilon": 0.01985448764436766,
+  "evaluation": null
+ },
+ {
+  "episode": 196,
+  "steps": 131,
+  "reward": 105.21292944750748,
+  "epsilon": 0.019457397891480308,
+  "evaluation": null
+ },
+ {
+  "episode": 197,
+  "steps": 354,
+  "reward": 318.31918725296885,
+  "epsilon": 0.0190682499336507,
+  "evaluation": null
+ },
+ {
+  "episode": 198,
+  "steps": 296,
+  "reward": 270.13358854290556,
+  "epsilon": 0.018686884934977686,
+  "evaluation": null
+ },
+ {
+  "episode": 199,
+  "steps": 194,
+  "reward": 169.70500548146666,
+  "epsilon": 0.01831314723627813,
+  "evaluation": null
+ },
+ {
+  "episode": 200,
+  "steps": 251,
+  "reward": 218.7180915696082,
+  "epsilon": 0.017946884291552567,
+  "evaluation": 275.3
+ },
+ {
+  "episode": 201,
+  "steps": 191,
+  "reward": 167.5152062917768,
+  "epsilon": 0.017587946605721515,
+  "evaluation": null
+ },
+ {
+  "episode": 202,
+  "steps": 166,
+  "reward": 143.3540196219169,
+  "epsilon": 0.017236187673607083,
+  "evaluation": null
+ },
+ {
+  "episode": 203,
+  "steps": 100,
+  "reward": 79.716485101101,
+  "epsilon": 0.016891463920134943,
+  "evaluation": null
+ },
+ {
+  "episode": 204,
+  "steps": 135,
+  "reward": 109.82613965896884,
+  "epsilon": 0.016553634641732245,
+  "evaluation": null
+ },
+ {
+  "episode": 205,
+  "steps": 174,
+  "reward": 153.34665197512362,
+  "epsilon": 0.0162225619488976,
+  "evaluation": null
+ },
+ {
+  "episode": 206,
+  "steps": 144,
+  "reward": 120.3471199083142,
+  "epsilon": 0.015898110709919647,
+  "evaluation": null
+ },
+ {
+  "episode": 207,
+  "steps": 427,
+  "reward": 400.2416179244176,
+  "epsilon": 0.015580148495721254,
+  "evaluation": null
+ },
+ {
+  "episode": 208,
+  "steps": 160,
+  "reward": 136.76942473920064,
+  "epsilon": 0.015268545525806828,
+  "evaluation": null
+ },
+ {
+  "episode": 209,
+  "steps": 262,
+  "reward": 231.70820982330497,
+  "epsilon": 0.014963174615290691,
+  "evaluation": null
+ },
+ {
+  "episode": 210,
+  "steps": 93,
+  "reward": 80.40005829924195,
+  "epsilon": 0.014663911122984877,
+  "evaluation": 227.4
+ },
+ {
+  "episode": 211,
+  "steps": 500,
+  "reward": 485.81535051279934,
+  "epsilon": 0.01437063290052518,
+  "evaluation": null
+ },
+ {
+  "episode": 212,
+  "steps": 298,
+  "reward": 279.98329756057603,
+  "epsilon": 0.014083220242514675,
+  "evaluation": null
+ },
+ {
+  "episode": 213,
+  "steps": 202,
+  "reward": 177.2206692259992,
+  "epsilon": 0.013801555837664382,
+  "evaluation": null
+ },
+ {
+  "episode": 214,
+  "steps": 74,
+  "reward": 62.2012985456153,
+  "epsilon": 0.013525524720911095,
+  "evaluation": null
+ },
+ {
+  "episode": 215,
+  "steps": 414,
+  "reward": 378.5946864166008,
+  "epsilon": 0.013255014226492874,
+  "evaluation": null
+ },
+ {
+  "episode": 216,
+  "steps": 205,
+  "reward": 180.99737383515463,
+  "epsilon": 0.012989913941963017,
+  "evaluation": null
+ },
+ {
+  "episode": 217,
+  "steps": 200,
+  "reward": 171.01789738659298,
+  "epsilon": 0.012730115663123756,
+  "evaluation": null
+ },
+ {
+  "episode": 218,
+  "steps": 160,
+  "reward": 130.7555887788301,
+  "epsilon": 0.012475513349861281,
+  "evaluation": null
+ },
+ {
+  "episode": 219,
+  "steps": 238,
+  "reward": 213.6518931133674,
+  "epsilon": 0.012226003082864055,
+  "evaluation": null
+ },
+ {
+  "episode": 220,
+  "steps": 274,
+  "reward": 247.72703204900034,
+  "epsilon": 0.011981483021206774,
+  "evaluation": 197.8
+ },
+ {
+  "episode": 221,
+  "steps": 247,
+  "reward": 232.30805044855813,
+  "epsilon": 0.011741853360782638,
+  "evaluation": null
+ },
+ {
+  "episode": 222,
+  "steps": 380,
+  "reward": 351.4457184429062,
+  "epsilon": 0.011507016293566985,
+  "evaluation": null
+ },
+ {
+  "episode": 223,
+  "steps": 131,
+  "reward": 114.55236195875332,
+  "epsilon": 0.011276875967695645,
+  "evaluation": null
+ },
+ {
+  "episode": 224,
+  "steps": 54,
+  "reward": 42.50003408561461,
+  "epsilon": 0.011051338448341731,
+  "evaluation": null
+ },
+ {
+  "episode": 225,
+  "steps": 155,
+  "reward": 133.09601537233678,
+  "epsilon": 0.010830311679374895,
+  "evaluation": null
+ },
+ {
+  "episode": 226,
+  "steps": 63,
+  "reward": 50.63011896888639,
+  "epsilon": 0.010613705445787398,
+  "evaluation": null
+ },
+ {
+  "episode": 227,
+  "steps": 210,
+  "reward": 179.4490409273421,
+  "epsilon": 0.01040143133687165,
+  "evaluation": null
+ },
+ {
+  "episode": 228,
+  "steps": 292,
+  "reward": 259.8127371582202,
+  "epsilon": 0.010193402710134216,
+  "evaluation": null
+ },
+ {
+  "episode": 229,
+  "steps": 179,
+  "reward": 162.43182398178615,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 230,
+  "steps": 285,
+  "reward": 254.84277417644074,
+  "epsilon": 0.01,
+  "evaluation": 131.3
+ },
+ {
+  "episode": 231,
+  "steps": 173,
+  "reward": 152.98928291177143,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 232,
+  "steps": 173,
+  "reward": 147.27926515387375,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 233,
+  "steps": 148,
+  "reward": 123.2949856352061,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 234,
+  "steps": 279,
+  "reward": 251.9879551203922,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 235,
+  "steps": 124,
+  "reward": 96.71887594591827,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 236,
+  "steps": 185,
+  "reward": 158.92107572205123,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 237,
+  "steps": 168,
+  "reward": 147.57758429925883,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 238,
+  "steps": 349,
+  "reward": 322.313192587695,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 239,
+  "steps": 167,
+  "reward": 138.92396685532302,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 240,
+  "steps": 292,
+  "reward": 268.9972413939919,
+  "epsilon": 0.01,
+  "evaluation": 230.9
+ },
+ {
+  "episode": 241,
+  "steps": 399,
+  "reward": 371.82749277150714,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 242,
+  "steps": 173,
+  "reward": 146.20217047834305,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 243,
+  "steps": 416,
+  "reward": 395.19686088182493,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 244,
+  "steps": 186,
+  "reward": 159.7706503540096,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 245,
+  "steps": 210,
+  "reward": 186.74341289066953,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 246,
+  "steps": 127,
+  "reward": 104.61358837233854,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 247,
+  "steps": 187,
+  "reward": 162.41262774223003,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 248,
+  "steps": 500,
+  "reward": 490.58567005608893,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 249,
+  "steps": 223,
+  "reward": 197.2681982574752,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 250,
+  "steps": 439,
+  "reward": 404.16063697764173,
+  "epsilon": 0.01,
+  "evaluation": 169.9
+ },
+ {
+  "episode": 251,
+  "steps": 338,
+  "reward": 310.91641693776455,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 252,
+  "steps": 68,
+  "reward": 55.46175840333453,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 253,
+  "steps": 242,
+  "reward": 212.53344442169183,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 254,
+  "steps": 301,
+  "reward": 281.2907764935866,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 255,
+  "steps": 139,
+  "reward": 122.21149508142838,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 256,
+  "steps": 347,
+  "reward": 313.9319144969573,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 257,
+  "steps": 261,
+  "reward": 230.1780118553549,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 258,
+  "steps": 234,
+  "reward": 208.30242750444438,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 259,
+  "steps": 301,
+  "reward": 271.72350266320865,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 260,
+  "steps": 365,
+  "reward": 343.0798817464439,
+  "epsilon": 0.01,
+  "evaluation": 171.4
+ },
+ {
+  "episode": 261,
+  "steps": 152,
+  "reward": 128.90272600832392,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 262,
+  "steps": 241,
+  "reward": 209.37705197256284,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 263,
+  "steps": 355,
+  "reward": 326.737180136994,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 264,
+  "steps": 218,
+  "reward": 193.96028762177147,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 265,
+  "steps": 289,
+  "reward": 260.2489406523297,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 266,
+  "steps": 236,
+  "reward": 208.31075107520448,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 267,
+  "steps": 451,
+  "reward": 424.4502611797928,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 268,
+  "steps": 142,
+  "reward": 115.14776794938372,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 269,
+  "steps": 235,
+  "reward": 210.9571495138865,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 270,
+  "steps": 391,
+  "reward": 364.38531162001897,
+  "epsilon": 0.01,
+  "evaluation": 181.2
+ },
+ {
+  "episode": 271,
+  "steps": 253,
+  "reward": 221.59500485379257,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 272,
+  "steps": 168,
+  "reward": 138.46843601290604,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 273,
+  "steps": 291,
+  "reward": 256.17790449410677,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 274,
+  "steps": 333,
+  "reward": 302.36264337188607,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 275,
+  "steps": 287,
+  "reward": 255.57575485517754,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 276,
+  "steps": 216,
+  "reward": 194.0926675216528,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 277,
+  "steps": 102,
+  "reward": 80.49897338915613,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 278,
+  "steps": 159,
+  "reward": 135.48080899785273,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 279,
+  "steps": 107,
+  "reward": 92.18601873465809,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 280,
+  "steps": 194,
+  "reward": 162.03613372766776,
+  "epsilon": 0.01,
+  "evaluation": 281.4
+ },
+ {
+  "episode": 281,
+  "steps": 115,
+  "reward": 94.9075934960274,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 282,
+  "steps": 500,
+  "reward": 463.973327963333,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 283,
+  "steps": 21,
+  "reward": 9.453036323748528,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 284,
+  "steps": 227,
+  "reward": 183.71288532263128,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 285,
+  "steps": 67,
+  "reward": 50.05968553833665,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 286,
+  "steps": 500,
+  "reward": 467.25872579189013,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 287,
+  "steps": 112,
+  "reward": 89.24009694373454,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 288,
+  "steps": 387,
+  "reward": 355.1342151009537,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 289,
+  "steps": 470,
+  "reward": 445.72409954234627,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 290,
+  "steps": 500,
+  "reward": 485.3530464335813,
+  "epsilon": 0.01,
+  "evaluation": 280.7
+ },
+ {
+  "episode": 291,
+  "steps": 435,
+  "reward": 414.1385709359196,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 292,
+  "steps": 18,
+  "reward": 6.6274845457286595,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 293,
+  "steps": 500,
+  "reward": 463.13205606266837,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 294,
+  "steps": 500,
+  "reward": 451.4666562075727,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 295,
+  "steps": 490,
+  "reward": 459.9266618634579,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 296,
+  "steps": 500,
+  "reward": 484.2406485126355,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 297,
+  "steps": 152,
+  "reward": 135.6937894679606,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 298,
+  "steps": 500,
+  "reward": 487.4378794454618,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 299,
+  "steps": 279,
+  "reward": 255.3069022668526,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 300,
+  "steps": 500,
+  "reward": 484.8138874040215,
+  "epsilon": 0.01,
+  "evaluation": 316.3
+ },
+ {
+  "episode": 301,
+  "steps": 207,
+  "reward": 191.6776021431549,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 302,
+  "steps": 64,
+  "reward": 51.123798221990015,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 303,
+  "steps": 252,
+  "reward": 233.39323734254276,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 304,
+  "steps": 429,
+  "reward": 398.97134232724807,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 305,
+  "steps": 217,
+  "reward": 194.8984756982275,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 306,
+  "steps": 500,
+  "reward": 482.0475074867249,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 307,
+  "steps": 189,
+  "reward": 152.657583553309,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 308,
+  "steps": 500,
+  "reward": 484.1663596769185,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 309,
+  "steps": 500,
+  "reward": 478.83834111859056,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 310,
+  "steps": 306,
+  "reward": 274.41945690369465,
+  "epsilon": 0.01,
+  "evaluation": 478.3
+ },
+ {
+  "episode": 311,
+  "steps": 500,
+  "reward": 460.0460471697153,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 312,
+  "steps": 500,
+  "reward": 481.375063726376,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 313,
+  "steps": 293,
+  "reward": 245.25089681521052,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 314,
+  "steps": 500,
+  "reward": 472.3504377288743,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 315,
+  "steps": 500,
+  "reward": 477.8499564426775,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 316,
+  "steps": 500,
+  "reward": 444.3703137318139,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 317,
+  "steps": 500,
+  "reward": 464.2842269693999,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 318,
+  "steps": 500,
+  "reward": 446.0998877145816,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 319,
+  "steps": 500,
+  "reward": 478.76299553746946,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 320,
+  "steps": 500,
+  "reward": 461.8420713632835,
+  "epsilon": 0.01,
+  "evaluation": 428.9
+ },
+ {
+  "episode": 321,
+  "steps": 500,
+  "reward": 472.66119589782903,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 322,
+  "steps": 500,
+  "reward": 486.998977039545,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 323,
+  "steps": 500,
+  "reward": 479.77231639663205,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 324,
+  "steps": 500,
+  "reward": 476.476147355892,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 325,
+  "steps": 500,
+  "reward": 452.23570612383793,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 326,
+  "steps": 500,
+  "reward": 471.1075236193134,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 327,
+  "steps": 500,
+  "reward": 490.6246298945276,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 328,
+  "steps": 500,
+  "reward": 466.22270350732384,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 329,
+  "steps": 500,
+  "reward": 466.9405696934324,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 330,
+  "steps": 500,
+  "reward": 460.2217602691378,
+  "epsilon": 0.01,
+  "evaluation": 353.0
+ },
+ {
+  "episode": 331,
+  "steps": 500,
+  "reward": 452.3397820056415,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 332,
+  "steps": 500,
+  "reward": 480.5003932552286,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 333,
+  "steps": 500,
+  "reward": 456.985981551558,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 334,
+  "steps": 500,
+  "reward": 472.77479686970355,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 335,
+  "steps": 500,
+  "reward": 468.31792461968695,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 336,
+  "steps": 500,
+  "reward": 483.4294276156812,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 337,
+  "steps": 500,
+  "reward": 474.50242328334105,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 338,
+  "steps": 248,
+  "reward": 218.54863619515697,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 339,
+  "steps": 500,
+  "reward": 470.7399461982539,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 340,
+  "steps": 500,
+  "reward": 481.230150623672,
+  "epsilon": 0.01,
+  "evaluation": 398.4
+ },
+ {
+  "episode": 341,
+  "steps": 500,
+  "reward": 462.5866407810011,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 342,
+  "steps": 500,
+  "reward": 468.1923330705842,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 343,
+  "steps": 500,
+  "reward": 482.4129852207391,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 344,
+  "steps": 500,
+  "reward": 456.9393690858906,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 345,
+  "steps": 172,
+  "reward": 147.19055841337521,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 346,
+  "steps": 284,
+  "reward": 258.1041742516217,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 347,
+  "steps": 500,
+  "reward": 466.63371350478826,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 348,
+  "steps": 500,
+  "reward": 474.7332811878064,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 349,
+  "steps": 342,
+  "reward": 314.7861232779921,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 350,
+  "steps": 500,
+  "reward": 485.54989180330847,
+  "epsilon": 0.01,
+  "evaluation": 349.0
+ },
+ {
+  "episode": 351,
+  "steps": 500,
+  "reward": 465.07473115122434,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 352,
+  "steps": 500,
+  "reward": 480.4498916988728,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 353,
+  "steps": 500,
+  "reward": 475.90311644536047,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 354,
+  "steps": 120,
+  "reward": 104.60996282622219,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 355,
+  "steps": 500,
+  "reward": 487.8437244415027,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 356,
+  "steps": 500,
+  "reward": 464.2847561758391,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 357,
+  "steps": 500,
+  "reward": 483.31478466013215,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 358,
+  "steps": 273,
+  "reward": 255.32142443216867,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 359,
+  "steps": 500,
+  "reward": 485.30453417561324,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 360,
+  "steps": 500,
+  "reward": 475.96269099797365,
+  "epsilon": 0.01,
+  "evaluation": 298.0
+ },
+ {
+  "episode": 361,
+  "steps": 500,
+  "reward": 472.3717977071648,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 362,
+  "steps": 500,
+  "reward": 446.3835394833237,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 363,
+  "steps": 100,
+  "reward": 88.02860791753045,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 364,
+  "steps": 215,
+  "reward": 196.1114124683197,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 365,
+  "steps": 85,
+  "reward": 72.50752109676542,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 366,
+  "steps": 350,
+  "reward": 330.97145102423366,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 367,
+  "steps": 57,
+  "reward": 45.05716615051496,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 368,
+  "steps": 214,
+  "reward": 193.0928574481864,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 369,
+  "steps": 284,
+  "reward": 266.49991234885516,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 370,
+  "steps": 406,
+  "reward": 358.51819946442265,
+  "epsilon": 0.01,
+  "evaluation": 84.0
+ },
+ {
+  "episode": 371,
+  "steps": 186,
+  "reward": 159.24016389790924,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 372,
+  "steps": 64,
+  "reward": 52.03863457164261,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 373,
+  "steps": 70,
+  "reward": 55.85774884822311,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 374,
+  "steps": 130,
+  "reward": 114.0651093649212,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 375,
+  "steps": 141,
+  "reward": 114.73819095389914,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 376,
+  "steps": 185,
+  "reward": 165.49475775407623,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 377,
+  "steps": 328,
+  "reward": 272.49369504463397,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 378,
+  "steps": 31,
+  "reward": 19.729761320259424,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 379,
+  "steps": 23,
+  "reward": 11.718907434563153,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 380,
+  "steps": 29,
+  "reward": 17.779298144741915,
+  "epsilon": 0.01,
+  "evaluation": 142.4
+ },
+ {
+  "episode": 381,
+  "steps": 105,
+  "reward": 92.56398838255555,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 382,
+  "steps": 157,
+  "reward": 140.31013113430814,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 383,
+  "steps": 151,
+  "reward": 133.91752631925044,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 384,
+  "steps": 43,
+  "reward": 30.641843900410457,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 385,
+  "steps": 57,
+  "reward": 45.350340738036905,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 386,
+  "steps": 476,
+  "reward": 444.8667098861771,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 387,
+  "steps": 227,
+  "reward": 209.87899299925198,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 388,
+  "steps": 146,
+  "reward": 132.1821931073094,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 389,
+  "steps": 242,
+  "reward": 224.00141753384398,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 390,
+  "steps": 271,
+  "reward": 253.30954144814746,
+  "epsilon": 0.01,
+  "evaluation": 216.0
+ },
+ {
+  "episode": 391,
+  "steps": 88,
+  "reward": 73.9353283060714,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 392,
+  "steps": 496,
+  "reward": 438.7859844260849,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 393,
+  "steps": 199,
+  "reward": 181.63810645155596,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 394,
+  "steps": 73,
+  "reward": 54.74656100103165,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 395,
+  "steps": 276,
+  "reward": 255.49309931268215,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 396,
+  "steps": 193,
+  "reward": 176.76785454638303,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 397,
+  "steps": 41,
+  "reward": 28.42481885015149,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 398,
+  "steps": 394,
+  "reward": 369.5663295361215,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 399,
+  "steps": 400,
+  "reward": 377.99176609247206,
+  "epsilon": 0.01,
+  "evaluation": null
+ },
+ {
+  "episode": 400,
+  "steps": 500,
+  "reward": 487.0440566712409,
+  "epsilon": 0.01,
+  "evaluation": 400.6
+ }
+]
